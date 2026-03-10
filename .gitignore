@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.claude/
+.env
+images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+data/
